@@ -1,16 +1,16 @@
 const theme = {
   colors: {
-    text: "#FFF",
-    background: "#1b2125",
+    text: "#000",
+    background: "#FFFFFF",
     primary: "#a27c4b",
     secondary: "#03521b",
     accent: "#ba1524",
-    light: "#a5a5a5",
+    light: "#e5e5e5",
     muted: "#1b2125",
   },
   fonts: {
-    body: "Open Sans, sans-serif",
-    heading: "Open Sans, sans-serif",
+    body: "Amethysta, serif",
+    heading: "Bree Serif, serif",
     monospace: "Melo, monospace",
   },
   fontWeights: {
@@ -26,6 +26,7 @@ const theme = {
   space: [0, 4, 8, 16, 32, 64, 128, 256, 512],
   text: {
     paragraph: {
+      fontSize: '2',
       marginTop: "1em",
       marginBottom: "1em",
     },
@@ -38,10 +39,11 @@ const theme = {
       fontFamily: 'heading',
       fontWeight: 'heading',
       lineHeight: 'heading',
+      textTransform: 'uppercase',
       color: 'secondary',
     },
     footer: {
-      color: 'white',
+      color: 'black',
     },
   },
   buttons: {
@@ -61,6 +63,8 @@ const theme = {
       },
     },
     nav: {
+      fontSize: '2',
+      textTransform: 'uppercase',
       color: "black",
       ":hover, :focus": {
         color: "secondary",

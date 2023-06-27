@@ -15,7 +15,7 @@ export default function Header(props) {
     <div sx={{ backgroundColor: "light" }}>
       <div style={{ float: "left" }}>
         <NavLink href="/">
-          <Logo style={{ margin: "1em" }} />
+          <Logo style={{ margin: "1em", textTransform: 'none' }} />
         </NavLink>
       </div>
       <div style={{ float: "left" }}>
