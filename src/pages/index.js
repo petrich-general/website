@@ -4,7 +4,6 @@ import Layout from "../components/layout"
 import { Paragraph } from "theme-ui"
 import Seo from "../components/seo"
 import Gallery from "@browniebroke/gatsby-image-gallery"
-import { StaticImage } from "gatsby-plugin-image"
 
 const IndexPage = ({ data }) => {
   const images = data.allFile.edges.map(({ node }) => node.childImageSharp)

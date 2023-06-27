@@ -11,6 +11,7 @@ export default function ContactPage(data) {
         <Grid width={[500, 600, null]}>
           <Box>
             <iframe
+              title="gmaps"
               style={{ float: "left", border: "0" }}
               width="600"
               height="450"
