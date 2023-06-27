@@ -16,7 +16,7 @@ const IndexPage = ({ data }) => {
           crackers, pre-made sandwiches, burritos, frozen foods, ice cream,
           bread, donuts, cookies, canned goods, noodle cups, baking ingredients,
           cleaning supplies, and that piece of hardware (plumbing, electrical,
-          fasteners, etc.) that you forgot while you were in town.
+          fasteners, garden, etc.) that you forgot while you were in town.
         </Paragraph>
         <Paragraph>
           Oh, and feed for your chickens, horses, dogs, cats, birds, llamas, and
