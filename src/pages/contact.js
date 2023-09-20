@@ -35,7 +35,7 @@ export default function ContactPage(data) {
               <Heading>
                 <FaClock /> Hours
               </Heading>
-              <Paragraph>Mon - Sat: 8am - 8pm</Paragraph>
+              <Paragraph>Mon - Sat: 8am - 7pm</Paragraph>
               <Paragraph>Sun: 9am - 6pm</Paragraph>
 
               <Paragraph>New Years Day: Closed</Paragraph>
