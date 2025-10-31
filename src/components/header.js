@@ -33,7 +33,7 @@ export default function Header(props) {
               <Paragraph variant='social'>
                 <NavLink
                   variant="social"
-                  href="https://www.facebook.com/Petrichs-General-Store-102590551933784"
+                  href="https://www.facebook.com/profile.php?id=61557300756665"
                 >
                   <FaFacebook />
                 </NavLink>
