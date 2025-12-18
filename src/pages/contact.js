@@ -46,7 +46,7 @@ export default function ContactPage(data) {
               <Paragraph>Thanksgiving: 9am - 12pm</Paragraph>
               <Paragraph>Christmas Eve: 8am – 6pm</Paragraph>
               <Paragraph>Christmas Day: Closed</Paragraph>
-              <Paragraph>New Years Eve: 8am - 6pm</Paragraph>
+              <Paragraph>New Years Eve: 8am - 7pm</Paragraph>
             </div>
           </Box>
           <Box></Box>
