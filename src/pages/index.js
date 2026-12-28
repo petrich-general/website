@@ -1,6 +1,7 @@
 import * as React from "react"
-import { graphql } from "gatsby"
+import { graphql, navigate } from "gatsby"
 import Layout from "../components/layout"
+import ProductSearchForm from "../components/product-search-form"
 import { Paragraph } from "theme-ui"
 import Seo from "../components/seo"
 import Gallery from "@browniebroke/gatsby-image-gallery"
@@ -11,6 +12,9 @@ const IndexPage = ({ data }) => {
   return (
     <Layout heading="Petrich's General Store">
       <div sx={{ maxWidth: "700px", padding: "3" }}>
+        <ProductSearchForm
+          onSearch={q => navigate(`/products/?${new URLSearchParams({ q })}`)}
+        />
         <Paragraph>
           We have beer, wine, soda, sparkling water, sports drinks, chips,
           crackers, pre-made sandwiches, burritos, frozen foods, ice cream,
