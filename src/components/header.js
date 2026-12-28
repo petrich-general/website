@@ -7,6 +7,7 @@ import Logo from "../svg/logo.svg";
 export default function Header(props) {
   const mainMenu = [
     { title: "Home", href: "/" },
+    { title: "Products", href: "/products/" },
     { title: "About Us", href: "/about" },
     { title: "Contact Us", href: "/contact" },
   ];
@@ -50,7 +51,7 @@ export default function Header(props) {
           </IconContext.Provider>
         </div>
         <div>
-          <Flex sx={{ padding: "1em", height: "100%" }}>
+          <Flex sx={{ padding: "1em", height: "100%", flexWrap: "wrap" }}>
             {mainMenu.map((item) => (
               <Box sx={{ padding: ".5em", display: "flex" }}>
                 <Paragraph sx={{ alignSelf: "flex-end", margin: "0em" }}>
